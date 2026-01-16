@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Habit Tracker</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <h2 class="logo">Habit Tracker</h2>
+      <nav>
+        <a class="active">Habits</a>
+        <a class="inactive">Trackers</a>
+        <a class="inactive">Statistics</a>
+      </nav>
+    </header>
+
+    <!-- Main -->
+    <main class="container">
+      <section class="top">
+        <div>
+          <h1>Today’s habits</h1>
+          <p>You have 4 tasks left for today.</p>
+        </div>
+        <button class="add-btn">+ Add new</button>
+      </section>
+
+      <!-- Habit Cards -->
+      <section class="cards">
+        <div class="card orange">
+          <div class="card-top">
+            <span>🐶</span>
+            <input type="checkbox" />
+          </div>
+          <h3>Walk the dog</h3>
+          <p>1 of 2 today</p>
+        </div>
+
+        <div class="card yellow">
+          <div class="card-top">
+            <span>💪</span>
+            <input type="checkbox" />
+          </div>
+          <h3>Go to the gym</h3>
+          <p>3 of 4 this week</p>
+        </div>
+
+        <div class="card green">
+          <div class="card-top">
+            <span>📘</span>
+            <input type="checkbox" />
+          </div>
+          <h3>Read 30 pages</h3>
+          <p>Daily goal</p>
+        </div>
+
+        <div class="card blue">
+          <div class="card-top">
+            <span>💧</span>
+            <input type="checkbox" />
+          </div>
+          <h3>Drink water</h3>
+          <p>1 of 2 today</p>
+        </div>
+      </section>
+    </main>
+
+    <div class="modal hidden">
+      <div class="modal-content">
+        <h3>Add New Habit</h3>
+        <input type="text" placeholder="Habit name" id="habitInput" />
+        <div class="modal-actions">
+          <button id="addHabitBtn">Add</button>
+          <button id="closeModalBtn">Cancel</button>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
